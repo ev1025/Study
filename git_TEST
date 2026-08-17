@@ -1,0 +1,4 @@
+git init
+git add . 파일.txt 폴더
+git status add 내역 확인
+git commit -m '커밋 내용'
