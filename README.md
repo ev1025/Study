@@ -58,6 +58,8 @@ CS_Project4/
 
 픽셀 값을 255로 나눠 0 ~ 1로 맞추고, 원래 학습용 60,000장의 25%를 검증용으로 떼었다. 평가용 10,000장은 이 노트북의 학습과 모델 선택에 쓰이지 않았다.
 
+<br>
+
 ### 4.2 모델
 
 **CNN 모델을 이용한 분류모델**
@@ -104,6 +106,8 @@ CS_Project4/
 <p align="center">
 <img src="https://user-images.githubusercontent.com/110000734/225843566-0ee9aa3f-309e-43e5-bb12-623d5d9f2d08.png" width="500" alt="학습 오차율과 정확도">
 </p>
+
+<br>
 
 ### 5.2 직접 모은 사진
 
