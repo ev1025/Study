@@ -84,7 +84,7 @@ git push origin main
 |---|---|
 | main | 배포된 버전 |
 | develop | main에서 갈라져 나온 개발용 브랜치 |
-| feature | 기능 하나를 개발하는 브랜치. 끝나면 develop에 합친다 |
+| feature | develop에서 갈라져 나와 기능 하나를 개발하는 브랜치. 끝나면 develop에 합친다 |
 | release | main에 바로 배포하지 않고 먼저 테스트하는 브랜치. 끝나면 main과 develop에 모두 합친다 |
 | hotfix | 배포된 main에서 버그를 찾았을 때 고치는 브랜치. 끝나면 main과 develop에 모두 합친다 |
 
@@ -95,6 +95,7 @@ gitGraph
     commit id: "개발 시작"
     branch feature/guild order: 4
     commit id: "guild 개발"
+    checkout develop
     branch feature/friend order: 5
     commit id: "friend 개발"
     checkout develop
