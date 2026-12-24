@@ -67,7 +67,7 @@
 - 기준은 연도별 사분위수다. 점수는 1 ~ 4점이다
 
 **[대용량 CSV](<파이썬_대용량csv.ipynb>)**
-- 메모리에 다 올라가지 않는 GA 방문 기록 `train_v2.csv` 를 예로 들어 나눠 읽는 법을 정리했다. 같은 이름의 파일을 전처리한 저장소가 [GA_LOG_ANALYST](https://github.com/ev1025/GA_LOG_ANALYST) 다
+- 메모리에 다 올라가지 않는 GA 방문 기록 `train_v2.csv` 를 예로 들어 나눠 읽는 법을 정리했다. 같은 이름의 파일을 전처리한 저장소가 [GA_LOG_ANALYST](../GA_LOG_ANALYST) 다
 
 <br>
 
