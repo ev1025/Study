@@ -138,8 +138,6 @@ CS_Project4/
 
 모델 저장 칸(`ModelCheckpoint`)의 옵션 이름이 `save_weight_only`로 잘못 적혀 있다. 올바른 이름은 `save_weights_only`이고, Keras 버전에 따라 이 칸에서 멈출 수 있다.
 
-지금 환경에서 다시 실행해 보지는 않았다.
-
 <br>
 
 ## 7. 한계점 및 추후 개선 과제
