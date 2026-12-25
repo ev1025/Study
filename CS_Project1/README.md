@@ -141,7 +141,7 @@ K가 붙은 값을 골라내는 기준이 "10보다 큰 값"이라, 원래 100�
 
 ## 6. 설치 및 실행 방법
 
-1. [Colab에서 노트북을 연다](https://colab.research.google.com/github/ev1025/CS_Project1/blob/main/AI_15_%EC%9D%B4%EC%A7%84%EC%9A%B0_Section1.ipynb)
+1. [Colab에서 노트북을 연다](https://colab.research.google.com/github/ev1025/Study/blob/main/CS_Project1/AI_15_%EC%9D%B4%EC%A7%84%EC%9A%B0_Section1.ipynb)
 2. `vgames2.csv`를 Colab 작업 폴더에 올린다 (저장소에는 없다)
 3. 위에서부터 차례로 실행한다
 

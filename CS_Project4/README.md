@@ -131,7 +131,7 @@ CS_Project4/
 
 ## 6. 설치 및 실행 방법
 
-1. [Colab에서 노트북을 연다](https://colab.research.google.com/github/ev1025/CS_Project4/blob/main/AI_15_%EC%9D%B4%EC%A7%84%EC%9A%B0_Section4.ipynb)
+1. [Colab에서 노트북을 연다](https://colab.research.google.com/github/ev1025/Study/blob/main/CS_Project4/AI_15_%EC%9D%B4%EC%A7%84%EC%9A%B0_Section4.ipynb)
 2. Weights & Biases 로그인 칸에 본인 계정의 키를 넣는다. 쓰지 않으려면 `wandb`가 들어간 칸과 `WandbCallback()`을 빼고, `epochs`와 `batch_size`에 10과 64를 직접 적는다
 3. 위에서부터 실행한다. Fashion MNIST는 Keras가 자동으로 내려받는다
 4. 샘플 예측을 하려면 의류 사진을 Google Drive에 넣고 `deep_dir` 경로를 고친다. 쓰던 사진 16장은 저장소에 없다

@@ -1,13 +1,14 @@
 # 학습 기록 모음 (Study)
 
-2022년 8월부터 2026년 12월까지 **데이터 분석, 머신러닝 · 딥러닝, 마케팅, 자연어 처리, LLM, Git 을 배우며 남긴 학습 기록 6개를 한 저장소에 모아 둔 것**이다.
+2022년 8월부터 2026년 12월까지 **데이터 분석, 머신러닝 · 딥러닝, 마케팅, 자연어 처리, LLM, Git 을 배우며 남긴 학습 기록 10개를 한 저장소에 모아 둔 것**이다.
 과정마다 폴더를 나눠 노트와 노트북 · 실습 데이터 · 커밋 이력을 함께 보관한다. 계속 개발하는 저장소가 아니라 보관용이다.
 
 ## 1. 프로젝트 개요
 
-저장소 6개로 흩어져 있던 학습 기록을 하나로 합쳤다. 노트북은 모두 77개이고, 배운 순서대로 여섯 갈래다.
+저장소 10개로 흩어져 있던 학습 기록을 하나로 합쳤다. 노트북은 모두 81개이고, 배운 순서대로 일곱 갈래다.
 
 - **데이터 분석과 AI 입문**: 코드스테이츠에서 배운 파이썬 · 통계 · 머신러닝 · 서비스 배포 · 딥러닝 · 자료구조 기록
+- **부트캠프 과제 4개**: 게임 출고량 분석, 코스피와 경제 지표 회귀, 수집에서 배포까지 파이프라인, 의류 사진 분류 (CNN)
 - **데이터 분석 기초**: 분석 이론 · 통계 · SQL · Tableau · 크롤링 · 파이썬을 필요할 때 찾아 쓰도록 정리한 노트
 - **로그 데이터 전처리**: 온라인 쇼핑몰의 구글 애널리틱스(GA) 방문 기록 1,708,337건을 분석할 수 있는 표로 정리
 - **디지털 마케팅**: 채널 운영, 광고 세팅, GA4 분석, 실무 문서 작성 노트
@@ -17,32 +18,37 @@
 | 분류 | 폴더 | 노트북 | 기간 | 통합 전 저장소 |
 |---|---|---:|---|---|
 | 데이터 분석 · AI 입문 | [`Code_States_Study`](Code_States_Study) | 11 (글 46개 별도) | 2022-08-12 ~ 2023-04-07 | `ev1025/Code_States_Study` |
+| 부트캠프 과제: 데이터 분석 | [`CS_Project1`](CS_Project1) | 2 (1개는 다른 프로젝트) | 2022-08-24 ~ 2023-04-19 | `ev1025/CS_Project1` |
+| 부트캠프 과제: 회귀 모델 | [`CS_Project2`](CS_Project2) | 1 | 2022-09-27 ~ 2023-03-17 | `ev1025/CS_Project2` |
+| 부트캠프 과제: 파이프라인 | [`CS_Project3`](CS_Project3) | 없음 (파이썬 코드) | 2022-11-03 ~ 2023-03-17 | `ev1025/CS_Project3` |
+| 부트캠프 과제: 딥러닝 | [`CS_Project4`](CS_Project4) | 1 | 2022-11-30 ~ 2023-04-27 | `ev1025/CS_Project4` |
 | 데이터 분석 기초 | [`DA_Study`](DA_Study) | 14 | 2023-01-08 ~ 2023-06-20 | `ev1025/DA_Study` |
 | 로그 데이터 전처리 | [`GA_LOG_ANALYST`](GA_LOG_ANALYST) | 2 | 2023-05-02 ~ 2023-05-18 | `ev1025/GA_LOG_ANALYST` |
 | 디지털 마케팅 | [`SNS_Marketer`](SNS_Marketer) | 12 | 2023-06-19 ~ 2023-07-17 | `ev1025/SNS_Marketer` |
 | 자연어 처리 · LLM | [`sesac_study`](sesac_study) | 38 | 2025-01-09 ~ 2025-02-24 | `ev1025/sesac_study` |
 | Git · 가상환경 | [`git_training`](git_training) | 없음 (노트 2개) | 2026-08-17 ~ 2026-12-24 | `ev1025/git_training` |
 
-- 기간은 첫 커밋부터 마지막 학습 커밋까지다 (`git_training` 을 뺀 다섯 폴더는 2026-12-24 이후의 정리 커밋을 뺐다)
-- 폴더끼리 서로 불러 쓰는 코드는 없다. 폴더 하나가 과정 하나다
+- 기간은 첫 커밋부터 마지막 학습 커밋까지다 (`git_training` 을 뺀 아홉 폴더는 2026-12-24 이후의 정리 커밋을 뺐다)
+- 폴더끼리 서로 불러 쓰는 코드는 없다. 폴더 하나가 과정 또는 과제 하나다
 - 파일별 설명은 각 폴더의 README 에 있다
 
 <br>
 
 ## 2. 시스템 아키텍처 및 파이프라인
 
-저장소 하나에 과정 폴더 6개를 둔다. 화살표는 배운 순서다.
+저장소 하나에 과정 폴더 6개와 과제 폴더 4개를 둔다. 화살표는 배운 순서다.
 
 ```mermaid
 %%{init: {"flowchart": {"wrappingWidth": 300}}}%%
 flowchart TD
     S["Code_States_Study (2022-08 ~ 2023-04)<br/>파이썬 · 통계 · 머신러닝<br/>배포 · 딥러닝 · 자료구조"]
+    P["CS_Project1 ~ 4 (2022-08 ~ 2023-04)<br/>분석 · 회귀 · 파이프라인 · CNN<br/>부트캠프 과제"]
     A["DA_Study (2023-01 ~ 06)<br/>분석 이론 · 통계 · SQL · Tableau<br/>크롤링 · 파이썬"]
     B["GA_LOG_ANALYST (2023-05)<br/>쇼핑몰 방문 기록 전처리<br/>유입 경로 점검 · 퍼널 표"]
     C["SNS_Marketer (2023-06 ~ 07)<br/>채널 운영 · 광고 · GA4<br/>실무 문서"]
     D["sesac_study (2025-01 ~ 02)<br/>파이썬 · 크롤링 · 자연어 처리<br/>LLM · Streamlit"]
     E["git_training (2026-08 ~ 12)<br/>Git 명령 · 브랜치<br/>가상환경"]
-    S --> A --> B --> C --> D --> E
+    S --> P --> A --> B --> C --> D --> E
 ```
 
 데이터를 직접 다룬 실습의 흐름 (입력에서 산출까지)
@@ -50,6 +56,10 @@ flowchart TD
 | 실습 | 입력 | 처리 | 산출 |
 |---|---|---|---|
 | [수집에서 웹 서비스까지](<Code_States_Study/코드스테이츠/GIT/프로젝트3_정리.ipynb>) | 쇼핑몰 상품명 | 크롤링 → CSV · JSON · SQLite 저장 → XGBoost 학습 → 모델 파일 저장 | Flask 웹에서 모델 불러오기 |
+| [게임 출고량 분석](<CS_Project1/AI_15_이진우_Section1.ipynb>) | 게임 16,598행 | 연도 · 단위 정리 → 지역 · 장르 · 플랫폼별 집계 → 군집 | 가설 3개 판정과 게임 제안 |
+| [코스피와 경제 지표](<CS_Project2/AI_15_이진우_Section2.ipynb>) | 지표별 CSV | 날짜 맞춰 병합 → 상관관계 → 다중회귀 · Ridge · Lasso | 일자별 4,739행 · 월별 223행 표, 회귀 모델 |
+| [의류 상품 파이프라인](CS_Project3/README.md) | 탑텐몰 상품 이름 | 크롤링 → SQLite 적재 → XGBoost 학습 → Flask | Heroku 웹 배포 |
+| [의류 사진 분류](<CS_Project4/AI_15_이진우_Section4.ipynb>) | Fashion MNIST 70,000장 | 크기 맞추기 → CNN 학습 → 직접 모은 사진 16장 시험 | 10종 분류 모델 |
 | [GA 방문 단위 전처리](<GA_LOG_ANALYST/GA전처리(Hits제외).ipynb>) | 쇼핑몰 방문 기록 | JSON 열 5개 펼치기 → 값이 하나뿐인 열 제거 → 유입 경로 점검 | 1,708,337행 표 |
 | [GA 화면 이동 전처리](<GA_LOG_ANALYST/Hits컬럼_전처리.ipynb>) | 같은 기록의 `hits` 열 | 세션 추리기 → 펼치기 → 퍼널 단계 붙이기 | 224,199행 표 (Tableau 용) |
 | [앱 리뷰 워드클라우드](<SNS_Marketer/도서관리뷰_크롤링_워드클라우드.ipynb>) | 구글 플레이 리뷰 | Selenium 수집 → Okt 로 명사만 추림 | 워드클라우드 |
@@ -61,8 +71,12 @@ flowchart TD
 ```
 Study/
 ├─ README.md            # 이 문서 (색인)
-├─ commit_map.tsv       # sesac_study 의 통합 전 커밋 해시 -> 새 해시
+├─ commit_map.tsv       # sesac_study · CS_Project2 의 통합 전 커밋 해시 -> 새 해시
 ├─ Code_States_Study/   # 코드스테이츠 과정 글 46개, 노트북 11개
+├─ CS_Project1/         # 게임 출고량 분석 과제
+├─ CS_Project2/         # 코스피 회귀 분석 과제
+├─ CS_Project3/         # 수집에서 배포까지 파이프라인 과제
+├─ CS_Project4/         # 의류 사진 분류 과제
 ├─ DA_Study/            # 데이터 분석 노트 14개
 ├─ GA_LOG_ANALYST/      # GA 방문 기록 전처리 노트북 2개
 ├─ SNS_Marketer/        # 디지털 마케팅 노트 12개
@@ -81,9 +95,9 @@ Study/
 | 묶음 | 도구 | 쓰인 폴더 |
 |---|---|---|
 | 데이터 분석 · 시각화 | Python, Pandas, Numpy, scikit-learn, SQL (MySQL · SQLite), Dask, Tableau, matplotlib, seaborn | `DA_Study`, `GA_LOG_ANALYST`, `sesac_study` |
-| 머신러닝 · 딥러닝 | scikit-learn, XGBoost, TensorFlow/Keras | `Code_States_Study` |
+| 머신러닝 · 딥러닝 | scikit-learn, XGBoost, TensorFlow/Keras, Weights & Biases | `Code_States_Study`, `CS_Project1` ~ `CS_Project4` |
 | 자연어 처리 · LLM | NLTK, KoNLPy, gensim, pyLDAvis, OpenAI API, LangChain, Chroma, Cohere 재정렬 | `sesac_study`, `SNS_Marketer` (KoNLPy) |
-| 수집 · 화면 · 마케팅 | Requests, BeautifulSoup, Selenium, Flask, Streamlit, GA4, 구글 태그관리자 | `Code_States_Study`, `DA_Study`, `GA_LOG_ANALYST`, `SNS_Marketer`, `sesac_study` |
+| 수집 · 화면 · 마케팅 | Requests, BeautifulSoup, Selenium, Flask, Streamlit, GA4, 구글 태그관리자 | `Code_States_Study`, `CS_Project3`, `DA_Study`, `GA_LOG_ANALYST`, `SNS_Marketer`, `sesac_study` |
 | 개발 환경 | Git, GitHub, venv, Conda, Jupyter, Docker | `git_training`, `Code_States_Study` |
 
 패키지 버전을 적은 목록 파일은 없다.
@@ -97,6 +111,10 @@ Study/
 | 폴더 | 데이터 | 규모 | 저장소에 있는지 |
 |---|---|---|---|
 | `Code_States_Study` | 손글씨 숫자(MNIST), 영화 리뷰(IMDB), 쇼핑몰 상품명 | 영화 리뷰 50,000건, 상품명 1,235행 | 없음 |
+| `CS_Project1` | 게임 출고 기록 `vgames2.csv` | 16,598행 | 없음 |
+| `CS_Project2` | 코스피 · 코스닥 · 금리 · 환율 · 물가 등 월별 지표 | 223개월 | 없음 |
+| `CS_Project3` | 탑텐몰 상품 이름 (평점은 무작위로 만든 값) | 1,219행 | 있음 (`category.csv`) |
+| `CS_Project4` | Fashion MNIST, 직접 모은 의류 사진 | 70,000장, 16장 | 없음 |
 | `DA_Study` | 롤 경기 기록, 제주 유동인구 공개 데이터 | 경기 기록 51,490행 | 없음 |
 | `GA_LOG_ANALYST` | 쇼핑몰 GA 방문 기록 `train_v2.csv` | 1,708,337행 (노트북 메모 기준 약 25GB) | 없음 |
 | `SNS_Marketer` | 구글 플레이 앱 리뷰 2종 | 190건, 2,563건 | 없음 |
@@ -122,6 +140,7 @@ Study/
 | 지표 | 의미 |
 |---|---|
 | 정확도 | 전체 가운데 맞게 분류한 비율 |
+| R² (결정계수) | 예측 대상의 변동 가운데 모델이 설명한 비율. 1 에 가까울수록 잘 설명한다 |
 | 승 · 패 | 같은 후기를 요약한 두 글을 GPT-4o 에게 보여 주고 어느 쪽이 나은지 고르게 한 결과 |
 | 손실 | 모델의 답이 정답과 얼마나 다른지를 나타내는 값. 작을수록 가깝다 |
 
@@ -132,6 +151,10 @@ Study/
 | 손글씨 숫자 분류 | 시험 정확도 **0.9758** | 은닉층 1개, 5번 반복 학습 |
 | 영화 리뷰 긍정 · 부정 분류 | 검증 정확도 0.8299, 학습 정확도 0.9609 | LSTM, 3번 반복 학습. 검증에 시험 데이터를 그대로 썼다 |
 | 수집에서 웹 서비스까지 | 시험 정확도 0.16 | 맞힐 평점을 무작위 수로 만든 연습이라 성능을 뜻하지 않는다 |
+| 게임 출고량 분석 | 일본만 롤플레잉이 1위 (**26.4%**), 나머지 지역은 액션이 1위 | 단위 변환 오류가 있어 실제보다 작게 잡힌 값이 있다 |
+| 코스피 월별 다중회귀 | 평가 R² **0.92** | 날짜를 섞어 나눴고 같은 달 지표로 설명한 값이라 앞날을 맞힌 점수가 아니다 |
+| 의류 상품 파이프라인 | 평점 분류 정확도 0.21 (5단계) | 평점이 무작위 값이라 성능을 뜻하지 않는다 |
+| 의류 사진 분류 | 평가 정확도 **0.9061** | Fashion MNIST 10,000장. 직접 모은 사진은 16장 중 4장만 맞혔다 |
 | GA 방문 단위 전처리 | 출처가 직접 방문인 565,975건 중 채널도 직접 방문인 것은 **48.3%** (273,134건) | 1,708,337행 전체 |
 | 숙소 후기 요약 | GPT-3.5 요약이 GPT-4 요약과 겨뤄 프롬프트에 따라 10번 중 **3승에서 10승**까지 달라졌다 | 조건마다 10번 |
 | RAG 구현 | 답변 1회 6.24초, 재정렬을 붙이면 7.1초 | 한 번씩 잰 값, 답의 정확도는 미측정 |
@@ -147,7 +170,7 @@ Study/
 
 ## 6. 설치 및 실행 방법
 
-설치할 것은 없다. 노트북은 GitHub 화면에서 출력까지 볼 수 있고, `Code_States_Study` · `DA_Study` · `GA_LOG_ANALYST` · `SNS_Marketer` 의 노트북은 맨 위 `Open in Colab` 단추로도 열린다.
+설치할 것은 없다. 노트북은 GitHub 화면에서 출력까지 볼 수 있고, `sesac_study` 를 뺀 폴더의 노트북은 맨 위 `Open in Colab` 단추로도 열린다.
 
 ```bash
 git clone https://github.com/ev1025/Study.git
@@ -171,8 +194,8 @@ git log history/DA_Study      # 그 과정의 통합 전 커밋 이력
 - **다시 실행하지 않음**: 합치면서 노트북을 다시 돌려 보지 않았다. 원본 데이터가 없거나 API 키가 필요해 그대로는 실행되지 않는 것이 있다
 - **배운 때의 내용**: 크롤링 코드, 광고 단가, 메뉴 위치는 배운 당시 기준이라 지금과 다를 수 있다
 - **알려진 오류**: 노트에서 잘못 적은 곳과 만들다 만 곳은 고치지 않고 각 폴더 README 끝에 적어 두었다
-- **합치며 고친 것**: 노트북 39개의 `Open in Colab` 주소와 `DA_Study` README 의 링크 1개를 새 위치로 바꾸고, `Code_States_Study` README 의 브랜치 안내 한 줄을 고쳤다. 나머지 파일은 그대로다
-- **커밋 해시**: `sesac_study` 는 2025-01-16 에 지운 수업 교재를 이력에서도 뺐다. 그래서 커밋 19개는 통합 전 저장소와 해시가 다르다 (날짜 · 메시지는 같다). 옛 해시는 `commit_map.tsv` 에서 새 해시를 찾는다
+- **합치며 고친 것**: 노트북 43개의 `Open in Colab` 주소와 README 4개의 링크 1개씩을 새 위치로 바꾸고, `Code_States_Study` README 의 브랜치 안내 한 줄을 고쳤다. 나머지 파일은 그대로다
+- **커밋 해시**: `sesac_study` 는 2025-01-16 에 지운 수업 교재를 이력에서도 뺐다. 그래서 커밋 19개는 통합 전 저장소와 해시가 다르다 (날짜 · 메시지는 같다). `CS_Project2` 도 2023년에 지운 노트북 3개를 이력에서 빼서 커밋 18개의 해시가 다르다. 옛 해시는 `commit_map.tsv` 에서 새 해시를 찾는다
 
 **추후 개선 과제 (Next steps)**
 
