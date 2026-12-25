@@ -18,25 +18,25 @@
 | 분류 | 폴더 | 노트북 | 기간 | 통합 전 저장소 |
 |---|---|---:|---|---|
 | 데이터 분석 · AI 입문 | [`Code_States_Study`](Code_States_Study) | 11 (글 46개 별도) | 2022-08-12 ~ 2023-04-07 | `ev1025/Code_States_Study` |
-| 부트캠프 과제: 데이터 분석 | [`CS_Project1`](CS_Project1) | 2 (1개는 다른 프로젝트) | 2022-08-24 ~ 2023-04-19 | `ev1025/CS_Project1` |
-| 부트캠프 과제: 회귀 모델 | [`CS_Project2`](CS_Project2) | 1 | 2022-09-27 ~ 2023-03-17 | `ev1025/CS_Project2` |
-| 부트캠프 과제: 파이프라인 | [`CS_Project3`](CS_Project3) | 없음 (파이썬 코드) | 2022-11-03 ~ 2023-03-17 | `ev1025/CS_Project3` |
-| 부트캠프 과제: 딥러닝 | [`CS_Project4`](CS_Project4) | 1 | 2022-11-30 ~ 2023-04-27 | `ev1025/CS_Project4` |
+| 부트캠프 과제: 데이터 분석 | [`CS_Project1`](Code_States_Study/CS_Project1) | 2 (1개는 다른 프로젝트) | 2022-08-24 ~ 2023-04-19 | `ev1025/CS_Project1` |
+| 부트캠프 과제: 회귀 모델 | [`CS_Project2`](Code_States_Study/CS_Project2) | 1 | 2022-09-27 ~ 2023-03-17 | `ev1025/CS_Project2` |
+| 부트캠프 과제: 파이프라인 | [`CS_Project3`](Code_States_Study/CS_Project3) | 없음 (파이썬 코드) | 2022-11-03 ~ 2023-03-17 | `ev1025/CS_Project3` |
+| 부트캠프 과제: 딥러닝 | [`CS_Project4`](Code_States_Study/CS_Project4) | 1 | 2022-11-30 ~ 2023-04-27 | `ev1025/CS_Project4` |
 | 데이터 분석 기초 | [`DA_Study`](DA_Study) | 14 | 2023-01-08 ~ 2023-06-20 | `ev1025/DA_Study` |
 | 로그 데이터 전처리 | [`GA_LOG_ANALYST`](GA_LOG_ANALYST) | 2 | 2023-05-02 ~ 2023-05-18 | `ev1025/GA_LOG_ANALYST` |
 | 디지털 마케팅 | [`SNS_Marketer`](SNS_Marketer) | 12 | 2023-06-19 ~ 2023-07-17 | `ev1025/SNS_Marketer` |
 | 자연어 처리 · LLM | [`sesac_study`](sesac_study) | 38 | 2025-01-09 ~ 2025-02-24 | `ev1025/sesac_study` |
 | Git · 가상환경 | [`git_training`](git_training) | 없음 (노트 2개) | 2026-08-17 ~ 2026-12-24 | `ev1025/git_training` |
 
-- 기간은 첫 커밋부터 마지막 학습 커밋까지다 (`git_training` 을 뺀 아홉 폴더는 2026-12-24 이후의 정리 커밋을 뺐다)
-- 폴더끼리 서로 불러 쓰는 코드는 없다. 폴더 하나가 과정 또는 과제 하나다
+- 기간은 첫 커밋부터 마지막 학습 커밋까지다 (`git_training` 을 뺀 나머지는 2026-12-24 이후의 정리 커밋을 뺐다)
+- 폴더끼리 서로 불러 쓰는 코드는 없다. 폴더 하나가 과정 하나이고, 코드스테이츠 과제 4개는 `Code_States_Study` 안에 있다
 - 파일별 설명은 각 폴더의 README 에 있다
 
 <br>
 
 ## 2. 시스템 아키텍처 및 파이프라인
 
-저장소 하나에 과정 폴더 6개와 과제 폴더 4개를 둔다. 화살표는 배운 순서다.
+저장소 하나에 과정 폴더 6개를 둔다. 화살표는 배운 순서다.
 
 ```mermaid
 %%{init: {"flowchart": {"wrappingWidth": 300}}}%%
@@ -56,10 +56,10 @@ flowchart TD
 | 실습 | 입력 | 처리 | 산출 |
 |---|---|---|---|
 | [수집에서 웹 서비스까지](<Code_States_Study/코드스테이츠/GIT/프로젝트3_정리.ipynb>) | 쇼핑몰 상품명 | 크롤링 → CSV · JSON · SQLite 저장 → XGBoost 학습 → 모델 파일 저장 | Flask 웹에서 모델 불러오기 |
-| [게임 출고량 분석](<CS_Project1/AI_15_이진우_Section1.ipynb>) | 게임 16,598행 | 연도 · 단위 정리 → 지역 · 장르 · 플랫폼별 집계 → 군집 | 가설 3개 판정과 게임 제안 |
-| [코스피와 경제 지표](<CS_Project2/AI_15_이진우_Section2.ipynb>) | 지표별 CSV | 날짜 맞춰 병합 → 상관관계 → 다중회귀 · Ridge · Lasso | 일자별 4,739행 · 월별 223행 표, 회귀 모델 |
-| [의류 상품 파이프라인](CS_Project3/README.md) | 탑텐몰 상품 이름 | 크롤링 → SQLite 적재 → XGBoost 학습 → Flask | Heroku 웹 배포 |
-| [의류 사진 분류](<CS_Project4/AI_15_이진우_Section4.ipynb>) | Fashion MNIST 70,000장 | 크기 맞추기 → CNN 학습 → 직접 모은 사진 16장 시험 | 10종 분류 모델 |
+| [게임 출고량 분석](<Code_States_Study/CS_Project1/AI_15_이진우_Section1.ipynb>) | 게임 16,598행 | 연도 · 단위 정리 → 지역 · 장르 · 플랫폼별 집계 → 군집 | 가설 3개 판정과 게임 제안 |
+| [코스피와 경제 지표](<Code_States_Study/CS_Project2/AI_15_이진우_Section2.ipynb>) | 지표별 CSV | 날짜 맞춰 병합 → 상관관계 → 다중회귀 · Ridge · Lasso | 일자별 4,739행 · 월별 223행 표, 회귀 모델 |
+| [의류 상품 파이프라인](Code_States_Study/CS_Project3/README.md) | 탑텐몰 상품 이름 | 크롤링 → SQLite 적재 → XGBoost 학습 → Flask | Heroku 웹 배포 |
+| [의류 사진 분류](<Code_States_Study/CS_Project4/AI_15_이진우_Section4.ipynb>) | Fashion MNIST 70,000장 | 크기 맞추기 → CNN 학습 → 직접 모은 사진 16장 시험 | 10종 분류 모델 |
 | [GA 방문 단위 전처리](<GA_LOG_ANALYST/GA전처리(Hits제외).ipynb>) | 쇼핑몰 방문 기록 | JSON 열 5개 펼치기 → 값이 하나뿐인 열 제거 → 유입 경로 점검 | 1,708,337행 표 |
 | [GA 화면 이동 전처리](<GA_LOG_ANALYST/Hits컬럼_전처리.ipynb>) | 같은 기록의 `hits` 열 | 세션 추리기 → 펼치기 → 퍼널 단계 붙이기 | 224,199행 표 (Tableau 용) |
 | [앱 리뷰 워드클라우드](<SNS_Marketer/도서관리뷰_크롤링_워드클라우드.ipynb>) | 구글 플레이 리뷰 | Selenium 수집 → Okt 로 명사만 추림 | 워드클라우드 |
@@ -72,11 +72,12 @@ flowchart TD
 Study/
 ├─ README.md            # 이 문서 (색인)
 ├─ commit_map.tsv       # sesac_study · CS_Project2 의 통합 전 커밋 해시 -> 새 해시
-├─ Code_States_Study/   # 코드스테이츠 과정 글 46개, 노트북 11개
-├─ CS_Project1/         # 게임 출고량 분석 과제
-├─ CS_Project2/         # 코스피 회귀 분석 과제
-├─ CS_Project3/         # 수집에서 배포까지 파이프라인 과제
-├─ CS_Project4/         # 의류 사진 분류 과제
+├─ Code_States_Study/   # 코드스테이츠 과정 글 46개, 노트북 11개, 과제 4개
+│  ├─ 코드스테이츠/     # 과정에서 쓴 글과 노트북
+│  ├─ CS_Project1/      # 게임 출고량 분석 과제
+│  ├─ CS_Project2/      # 코스피 회귀 분석 과제
+│  ├─ CS_Project3/      # 수집에서 배포까지 파이프라인 과제
+│  └─ CS_Project4/      # 의류 사진 분류 과제
 ├─ DA_Study/            # 데이터 분석 노트 14개
 ├─ GA_LOG_ANALYST/      # GA 방문 기록 전처리 노트북 2개
 ├─ SNS_Marketer/        # 디지털 마케팅 노트 12개

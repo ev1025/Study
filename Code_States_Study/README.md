@@ -61,6 +61,15 @@
 | [Section5 Sprint 2](<코드스테이츠/컴퓨터기초/Section5_Sprint_2.ipynb>) | 연결 리스트, 큐, 스택, 재귀, 트리, 정렬과 탐색 |
 | [Section5 Sprint 3](<코드스테이츠/컴퓨터기초/Section5_sprint_3.ipynb>) | 해시, 그래프, 너비 · 깊이 우선 탐색, 동적 계획법, 그리디 |
 
+**부트캠프 과제**
+
+| 폴더 | 내용 |
+|---|---|
+| [CS_Project1](CS_Project1) | 게임 출고량으로 지역별 선호 장르와 플랫폼 흐름 분석 |
+| [CS_Project2](CS_Project2) | 코스피와 경제 지표 6개의 상관관계 · 회귀 모델 |
+| [CS_Project3](CS_Project3) | 의류 상품 수집에서 SQLite 적재 · 분류 모델 · Flask 배포까지 |
+| [CS_Project4](CS_Project4) | 의류 사진 10종을 나누는 CNN 분류 모델 |
+
 <br>
 
 ## 3. 대표 노트

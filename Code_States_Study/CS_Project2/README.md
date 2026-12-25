@@ -195,7 +195,7 @@ R²(결정계수)는 코스피의 변동 중 모델이 설명한 비율이다. R
 
 ## 6. 설치 및 실행 방법
 
-1. [Colab에서 노트북을 연다](https://colab.research.google.com/github/ev1025/Study/blob/main/CS_Project2/AI_15_%EC%9D%B4%EC%A7%84%EC%9A%B0_Section2.ipynb)
+1. [Colab에서 노트북을 연다](https://colab.research.google.com/github/ev1025/Study/blob/main/Code_States_Study/CS_Project2/AI_15_%EC%9D%B4%EC%A7%84%EC%9A%B0_Section2.ipynb)
 2. CSV를 Google Drive의 `MyDrive/코드스테이츠/프로젝트/프로젝트2/`에 넣는다 (저장소에는 없다)
 3. 나눔 폰트 설치 칸을 실행하고 런타임을 재시작한 뒤 차례로 실행한다
 
