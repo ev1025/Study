@@ -28,7 +28,6 @@
 | 자연어 처리 · LLM | [`sesac_study`](sesac_study) | 38 | 2025-01-09 ~ 2025-02-24 | `ev1025/sesac_study` |
 | Git · 가상환경 | [`git_training`](git_training) | 없음 (노트 2개) | 2026-08-17 ~ 2026-12-24 | `ev1025/git_training` |
 
-- 기간은 첫 커밋부터 마지막 학습 커밋까지다 (`git_training` 을 뺀 나머지는 2026-12-24 이후의 정리 커밋을 뺐다)
 - 폴더끼리 서로 불러 쓰는 코드는 없다. 폴더 하나가 과정 하나이고, 코드스테이츠 과제 4개는 `Code_States_Study` 안에 있다
 - 파일별 설명은 각 폴더의 README 에 있다
 

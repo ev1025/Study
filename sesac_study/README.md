@@ -8,7 +8,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 기간 | 2025-01-09 ~ 2025-02-24 (커밋 기준) |
+| 기간 | 2025-01-09 ~ 2025-02-24 |
 | 구성 | 노트북 38개 (자동 저장 사본 6개 제외), Streamlit 파이썬 파일, 실습 데이터 |
 | 언어 모델 | OpenAI API, LangChain, Chroma(벡터 저장소), Cohere(검색 결과 재정렬) |
 | 자연어 처리 | NLTK, KoNLPy, scikit-learn, gensim, pyLDAvis |

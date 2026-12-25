@@ -6,7 +6,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 기간 | 2023-01-08 ~ 2023-06-20 (커밋 기준) |
+| 기간 | 2023-01-08 ~ 2023-06-20 |
 | 구성 | Google Colab 노트북 14개 (이론 · 책 3개, SQL 4개, Tableau 1개, 크롤링 2개, 파이썬 4개) |
 | 다룬 도구 | Python, Pandas, scikit-learn, SQL (MySQL · SQLite), Tableau, Selenium, BeautifulSoup, Dask |
 | 성격 | 문법 틀과 개념 정리가 중심이고, 실제 데이터를 쓴 실습이 일부 섞여 있다 |

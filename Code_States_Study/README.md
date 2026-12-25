@@ -6,7 +6,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 기간 | 2022-08-12 ~ 2023-04-07 (커밋 기준). 일지에 적힌 첫 날짜는 2022-08-02 |
+| 기간 | 2022-08-12 ~ 2023-04-07 |
 | 구성 | 글(md) 46개, Google Colab 노트북 11개 |
 | 다룬 도구 | Python, Pandas, scikit-learn, XGBoost, TensorFlow/Keras, SQLite, PostgreSQL, Flask, Docker |
 | 성격 | 개념 정리와 따라 하기 실습이 중심이고, 작은 서비스 프로젝트가 1개 있다 |
