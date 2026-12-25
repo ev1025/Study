@@ -160,7 +160,7 @@ gunicorn --workers=2 "app:create_app()"
 | `/html` | 예측 화면 |
 | `/json` | 수집 데이터 |
 
-`데이터크롤링.py`를 실행하면 수집과 학습을 처음부터 다시 하고, 실행한 폴더의 `category.*` 파일을 덮어쓴다. 웹에 반영하려면 새 `category.json`과 `category.pkl`을 `flask_app/`으로 옮긴다. 지금 환경에서 다시 실행해 보지는 않았고, 사이트 구조가 바뀌었으면 수집이 되지 않는다.
+`데이터크롤링.py`를 실행하면 수집과 학습을 처음부터 다시 하고, 실행한 폴더의 `category.*` 파일을 덮어쓴다. 웹에 반영하려면 새 `category.json`과 `category.pkl`을 `flask_app/`으로 옮긴다. 수집 코드는 작업 당시의 사이트 구조에 맞춰져 있다.
 
 <br>
 
